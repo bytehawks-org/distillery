@@ -434,9 +434,9 @@ package:
     variant:
       - name: stable
         major_version: 9.1
-        patch_version: 3
-        full_version: 9.1.3
-        commit: 29173b67508b2de4c0f0ed551f3b47cf19fc3ca8
+        patch_version: 5
+        full_version: 9.1.5
+        commit: 0c5bff54799b795a4c8c960a93a54febaa907ed2
     license: BSD-3-Clause
     website: https://valkey.io/
     depends_on:
