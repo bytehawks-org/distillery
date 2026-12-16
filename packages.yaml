@@ -96,9 +96,9 @@ package:
     variant:
       - name: all
         major_version: 10
-        patch_version: 49
-        full_version: '10.49'
-        sha256: 929f0b20e62879252a15886b06c89f1edef61a363cbd5826fb041080a5e557ae
+        patch_version: 50
+        full_version: '10.50'
+        sha256: 6b82c13aec938cc8187e31d067277160ebd2262524c3ecd2dbf392511d623e4d
     license: BSD-3-Clause
     website: https://www.pcre.org/
     git:
