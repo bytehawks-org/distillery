@@ -1608,8 +1608,8 @@ package:
       - name: stable
         major_version: 28
         patch_version: 5
-        full_version: 28.5.0.8
-        sha256: 8a696e15bcbe5d57197b1f4c03c92d415f9fd9af70f9222a05911c8a5463cba6
+        full_version: 28.5.0.11
+        sha256: 8a16d1cc815be6c3ae327cfafb56bc84b309334867df2cf477e6778dd215d717
     license: Apache-2.0
     website: https://www.erlang.org/
     depends_on:
